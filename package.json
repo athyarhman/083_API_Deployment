@@ -1,0 +1,31 @@
+{
+  "name": "083_api_deployment",
+  "version": "1.0.0",
+  "description": "REST API Relasi Genre, Penulis, dan Komik - Praktikum 10 API Deployment",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "sequelize",
+    "postgres",
+    "vercel"
+  ],
+  "author": "Athyah Rahman - 20240140083",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
